@@ -1,12 +1,12 @@
 Package: perfumecomposer
-Version: 1.0.23
+Version: 1.0.24
 Architecture: amd64
 Maintainer: Christopher <perfumecomposer@gmail.com>
-Filename: pool/main/p/perfume-composer/PerfumeComposer_1.0.23.deb
-Size: 49742956
-MD5sum: e6d67f5995e48079502ad780766575ac
-SHA1: a5e9569fd759a8116924f3899fdd42128cb03353
-SHA256: 6d9be5a24a2c4747cc38676482b0758e7cc8ed8a64dfd3cb02675e930fd6f520
+Filename: pool/main/p/perfume-composer/PerfumeComposer_1.0.24.deb
+Size: 46685946
+MD5sum: c5e8ef72666a09c7eb373625c906cff7
+SHA1: 99734033dfd8145248a8e768252b29e0830449b6
+SHA256: 61baddccbc673045696c027b1ed9b0e458dcad0300c3bdddc24f21ecc2ecf217
 Section: utils
 Priority: optional
 Description: Program designed for the professional perfumer
